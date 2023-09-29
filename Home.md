@@ -1,6 +1,6 @@
 A DFL file contains two things, a header, and portions.
 
-Portions are made up of two parts, the head, and the data. 
+Portions are made up of two parts, the head, and the [data](https://github.com/D-Shwagginz/dfl/wiki/Data). 
 
 # DFL Format:
 ## Header
