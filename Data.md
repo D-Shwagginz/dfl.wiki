@@ -54,8 +54,8 @@ color_data | 9 + Size of colors_size + colors_size | [color data](https://github
 | same_color_len -- if same_color_len_byte_size is 8 | 2 | 8 | U64 | The length of the duplicate data in a row |
 | | | | | |
 
-#### Color index if has_data = 1
-#### if has_data == 0, this data would be (alpha = 0)/null/void to show transparency
+Color index if has_data = 1
+if has_data == 0, this data would be (alpha = 0)/null/void to show transparency
 | | | | | |
 | --- | --- | --- | --- | --- |
 | color_index -- if color_byte_size is 1 | 2 + Size of same_color_len | 1 | U8 | The index of the color into the array of colors |
