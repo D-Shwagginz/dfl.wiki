@@ -19,4 +19,5 @@ Portions are made up of two parts, the head, and the [data](https://github.com/D
 ### Data
 | Name | Offset | Size | Type | Description |
 | --- | --- | --- | --- | --- |
-| data | 2 + namelength | Data-Dependent | [Data](https://github.com/D-Shwagginz/dfl/wiki/Data) | The data of the portion |
+| data | 2 + namelength | [Data](https://github.com/D-Shwagginz/dfl/wiki/Data)-Dependent | 
+[Data](https://github.com/D-Shwagginz/dfl/wiki/Data) | The data of the portion |
