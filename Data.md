@@ -6,6 +6,7 @@ Here is a list of all the data types with the head-type number they are:
 | Empty | 0 |
 | Sound | 1 |
 | Graphic | 2 |
+| Palette | 3 |
 
 ## Empty
 The Empty Data type doesn't contain any data.
@@ -45,3 +46,10 @@ The Empty Data type doesn't contain any data.
 | same_color_len | 2 | same_color_len_byte_size | same_color_len_byte_size-Dependent | The length of the duplicate data in a row |
 | | | | | |
 | color_index if has_data = 1 | 2 + same_color_len_byte_size | color_byte_size | color_byte_size-Dependent | The index of the color into the array of colors |
+
+## Palette
+| Name | Offset | Size | Type | Description |
+| --- | --- | --- | --- | --- |
+| size_byte_size | 0 | 1 | U8 | The byte size of size|
+| size | 1 | size_byte_size | size_byte_size-Dependent | The size of colors |
+| colors | 2 | size | color[size] | The array of colors
