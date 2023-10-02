@@ -178,3 +178,26 @@
             - color_index | if has_data == 0
                 NULL
 ```
+
+### Palette
+```
+- Palette
+    
+    1. size_byte_size
+        - Offset: 0
+        - Size: 1
+        - Type: U8
+        - Description: The byte size of size
+
+    2. size
+        - Offset: 1
+        - Size: size_byte_size
+        - Type: size_byte_size-Dependent
+        - Description: The size of colors
+
+    3. size
+        - Offset: 1 + size_byte_size
+        - Size: size
+        - Type: [color](https://github.com/D-Shwagginz/dfl/wiki/Data/#color)[size]
+        - Description: The array of colors
+```
