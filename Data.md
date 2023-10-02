@@ -52,4 +52,4 @@ The Empty Data type doesn't contain any data.
 | --- | --- | --- | --- | --- |
 | size_byte_size | 0 | 1 | U8 | The byte size of size|
 | size | 1 | size_byte_size | size_byte_size-Dependent | The size of colors |
-| colors | 2 | size | [color](https://github.com/D-Shwagginz/dfl/wiki/Data/#color)[size] | The array of colors
+| colors | 1 + size_byte_size | size | [color](https://github.com/D-Shwagginz/dfl/wiki/Data/#color)[size] | The array of colors
