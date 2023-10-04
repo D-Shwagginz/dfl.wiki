@@ -53,3 +53,11 @@ The Empty Data type doesn't contain any data.
 | size_byte_size | 0 | 1 | U8 | The byte size of size|
 | size | 1 | size_byte_size | size_byte_size-Dependent | The size of colors |
 | colors | 1 + size_byte_size | size | [color](https://github.com/D-Shwagginz/dfl/wiki/Data/#color)[size] | The array of colors
+
+## PalGraphic
+| Name | Offset | Size | Type | Description |
+| --- | --- | --- | --- | --- |
+| width | 0 | 4 | U32 | The width of the graphic |
+| height | 4 | 4 | U32 | The height of the graphic |
+| color_byte_size | 8 | 1 | U8 | The byte size of the biggest color |
+| pixel_data | 9 | [pixel data](https://github.com/D-Shwagginz/dfl/wiki/Data/#pixel-data)-Dependent | [pixel data](https://github.com/D-Shwagginz/dfl/wiki/Data/#pixel-data)[[pixel data](https://github.com/D-Shwagginz/dfl/wiki/Data/#pixel-data)-Dependent] | The array of pixel data |
