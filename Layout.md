@@ -201,3 +201,31 @@
         - Type: [color](https://github.com/D-Shwagginz/dfl/wiki/Data/#color)[size]
         - Description: The array of colors
 ```
+
+### PalGraphic
+```
+- PalGraphic
+    
+    1. width
+        - Offset: 0
+        - Size: 4
+        - Type: U32
+        - Description: The width of the graphic
+
+    2. height
+        - Offset: 4
+        - Size: 4
+        - Type: U32
+        - Description: The height of the graphic
+
+    3. color_byte_size
+        - Offset: 8
+        - Size: 1
+        - Type: U8
+        - Description: The byte size of the colors in pixel_data
+
+    4. pixel_data
+        - Offset: 9
+        - Size: pixel_data-Dependent
+        - Type: pixel data[pixel data-Dependent]
+        - Description: The array of pixel data
