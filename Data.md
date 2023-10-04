@@ -59,5 +59,5 @@ The Empty Data type doesn't contain any data.
 | --- | --- | --- | --- | --- |
 | width | 0 | 4 | U32 | The width of the graphic |
 | height | 4 | 4 | U32 | The height of the graphic |
-| color_byte_size | 8 | 1 | U8 | The byte size of the biggest color |
+| color_byte_size | 8 | 1 | U8 | The byte size of the colors in pixel_data |
 | pixel_data | 9 | [pixel data](https://github.com/D-Shwagginz/dfl/wiki/Data/#pixel-data)-Dependent | [pixel data](https://github.com/D-Shwagginz/dfl/wiki/Data/#pixel-data)[[pixel data](https://github.com/D-Shwagginz/dfl/wiki/Data/#pixel-data)-Dependent] | The array of pixel data |
