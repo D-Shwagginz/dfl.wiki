@@ -26,10 +26,12 @@ The Empty Data type doesn't contain any data.
 | --- | --- | --- | --- | --- |
 | width | 0 | 4 | U32 | The width of the graphic |
 | height | 4 | 4 | U32 | The height of the graphic |
-| colors_byte_size | 8 | 1 | U8 | The byte size of colors_size |
-| colors_size | 9 | colors_byte_size | colors_byte_size-Dependent | The size of colors |
-| colors | 9 + colors_byte_size | colors_size | [color](https://github.com/D-Shwagginz/dfl/wiki/Data/#color)[colors_size] | The array of colors | 
-| pixel_data | 9 + colors_byte_size + colors_size | [pixel data](https://github.com/D-Shwagginz/dfl/wiki/Data/#pixel-data)-Dependent | [pixel data](https://github.com/D-Shwagginz/dfl/wiki/Data/#pixel-data)[[pixel data](https://github.com/D-Shwagginz/dfl/wiki/Data/#pixel-data)-Dependent] | The array of pixel data |
+| x_offset | 8 | 2 | I16 | The x offset of the graphic |
+| y_offset | 10 | 2 | I16 | The y offset of the graphic |
+| colors_byte_size | 12 | 1 | U8 | The byte size of colors_size |
+| colors_size | 13 | colors_byte_size | colors_byte_size-Dependent | The size of colors |
+| colors | 13 + colors_byte_size | colors_size | [color](https://github.com/D-Shwagginz/dfl/wiki/Data/#color)[colors_size] | The array of colors | 
+| pixel_data | 13 + colors_byte_size + colors_size | [pixel data](https://github.com/D-Shwagginz/dfl/wiki/Data/#pixel-data)-Dependent | [pixel data](https://github.com/D-Shwagginz/dfl/wiki/Data/#pixel-data)[[pixel data](https://github.com/D-Shwagginz/dfl/wiki/Data/#pixel-data)-Dependent] | The array of pixel data |
 
 ### color
 | Name | Offset | Size | Type | Description |
