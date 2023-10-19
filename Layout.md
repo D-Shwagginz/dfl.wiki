@@ -104,26 +104,38 @@
         - Type: U32
         - Description: The height of the graphic
 
-    3. colors_byte_size
+    3. x_offset
         - Offset: 8
+        - Size: 2
+        - Type: I32
+        - Description: The x offset of the graphic
+
+    4. height
+        - Offset: 10
+        - Size: 2
+        - Type: I32
+        - Description: The y offset of the graphic
+
+    5. colors_byte_size
+        - Offset: 12
         - Size: 1
         - Type: U8
         - Description: The byte size of colors_size
 
-    4. colors_size
-        - Offset: 9
+    6. colors_size
+        - Offset: 13
         - Size: colors_byte_size
         - Type: colors_byte_size-Dependent
         - Description: The size of colors
 
-    5. colors
-        - Offset: 9 + colors_byte_size
+    7. colors
+        - Offset: 13 + colors_byte_size
         - Size: colors_size
         - Type: color[colors_size]
         - Description: The array of colors
 
-    6. pixel_data
-        - Offset: 9 + colors_byte_size + colors_size
+    8. pixel_data
+        - Offset: 13 + colors_byte_size + colors_size
         - Size: pixel_data-Dependent
         - Type: pixel data[pixel data-Dependent]
         - Description: The array of pixel data
